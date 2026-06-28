@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arthur Tiradentes — Portfólio</title>
+
+  <!-- Arquivo de estilos externo -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- =============================================
+       NAVEGAÇÃO FIXA
+       Os links usam âncoras (#id) para navegar entre
+       seções sem recarregar a página.
+       ============================================= -->
+  <nav>
+    <div class="nav-conteudo">
+      <a href="#sobre" class="nav-logo">Arthur Tiradentes</a>
+
+      <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <!-- Botão de alternar tema claro/escuro -->
+      <button id="btn-tema" title="Alternar tema">🌙</button>
+    </div>
+  </nav>
+
+  <!-- =============================================
+       SEÇÃO 1 — SOBRE MIM
+       ============================================= -->
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+
+    <p>Olá! Me chamo <strong>Arthur Tiradentes</strong>, tenho 22 anos e sou estudante de
+      Análise e Desenvolvimento de Sistemas na Uninter.</p>
+
+    <p>Tenho interesse em desenvolvimento web, especialmente em criar páginas
+      funcionais e bem organizadas usando HTML, CSS e JavaScript.</p>
+
+    <p>Fora dos estudos, gosto de:</p>
+    <ul>
+      <li>🎮 Jogar videogame</li>
+      <li>📚 Ler livros de tecnologia e ficção científica</li>
+      <li>🚴 Andar de bicicleta nos fins de semana</li>
+      <li>☕ Experimentar cafés diferentes</li>
+      <li>🎵 Ouvir música (rock e MPB)</li>
+    </ul>
+  </section>
+
+  <hr class="separador" />
+
+  <!-- =============================================
+       SEÇÃO 2 — FORMAÇÃO
+       ============================================= -->
+  <section id="formacao">
+    <h2>Formação</h2>
+
+    <!-- Card de formação principal -->
+    <div class="card-formacao">
+      <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+      <div class="periodo">2025 — Atual · Uninter</div>
+      <p>Curso focado em desenvolvimento de software, banco de dados e redes.
+        Previsão de conclusão em dezembro de 2027.</p>
+    </div>
+
+    <!-- Card de formação secundária -->
+    <div class="card-formacao">
+      <h3>Ensino Médio Técnico em Informática</h3>
+      <div class="periodo">2019 — 2021 · CEFET-MG, Belo Horizonte</div>
+      <p>Integração entre ensino médio regular e disciplinas técnicas de TI,
+        como programação, redes e hardware.</p>
+    </div>
+
+    <!-- Subseção: Idiomas -->
+    <p class="subtitulo">Idiomas</p>
+    <ul class="lista-idiomas">
+      <li>🇧🇷 Português — Nativo</li>
+      <li>🇺🇸 Inglês — Avançado (C2)</li>
+      <li>🇪🇸 Espanhol — Básico (A2)</li>
+    </ul>
+
+    <!-- Subseção: Cursos extras -->
+    <p class="subtitulo">Cursos complementares</p>
+
+    <div class="card-formacao">
+      <h3>JavaScript Moderno (ES6+)</h3>
+      <div class="periodo">2025 · Udemy · 40h</div>
+    </div>
+
+    <div class="card-formacao">
+      <h3>Git e GitHub na prática</h3>
+      <div class="periodo">2025 · Rocketseat · 10h</div>
+    </div>
+
+    <div class="card-formacao">
+      <h3>SQL e Banco de Dados</h3>
+      <div class="periodo">2025 · DIO · 25h</div>
+    </div>
+  </section>
+
+  <hr class="separador" />
+
+  <!-- =============================================
+       SEÇÃO 3 — PORTFÓLIO
+       ============================================= -->
+  <section id="portfolio">
+    <h2>Portfólio</h2>
+
+    <!-- Grade de projetos -->
+    <div class="grade-projetos">
+
+      <!-- Projeto 1 -->
+      <div class="card-projeto">
+        <h3>Lista de Tarefas</h3>
+        <p>App de to-do list com adicionar, marcar e remover tarefas. Dados salvos no localStorage.</p>
+        <div class="links-projeto">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">→ GitHub</a>
+          <a href="https://example.com" target="_blank" rel="noopener noreferrer">→ Ver demo</a>
+        </div>
+      </div>
+
+      <!-- Projeto 2 -->
+      <div class="card-projeto">
+        <h3>Calculadora Web</h3>
+        <p>Calculadora simples feita com HTML, CSS e JavaScript puro, com histórico de operações.</p>
+        <div class="links-projeto">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">→ GitHub</a>
+          <a href="https://example.com" target="_blank" rel="noopener noreferrer">→ Ver demo</a>
+        </div>
+      </div>
+
+      <!-- Projeto 3 -->
+      <div class="card-projeto">
+        <h3>Página de Receitas</h3>
+        <p>Site de receitas culinárias com busca por ingrediente e layout responsivo em CSS Grid.</p>
+        <div class="links-projeto">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">→ GitHub</a>
+        </div>
+      </div>
+
+      <!-- Projeto 4 -->
+      <div class="card-projeto">
+        <h3>Quiz de Conhecimentos</h3>
+        <p>Quiz com perguntas em JSON, temporizador por questão e placar final ao término.</p>
+        <div class="links-projeto">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">→ GitHub</a>
+          <a href="https://example.com" target="_blank" rel="noopener noreferrer">→ Ver demo</a>
+        </div>
+      </div>
+
+      <!-- Projeto 5 -->
+      <div class="card-projeto">
+        <h3>Portfólio Pessoal</h3>
+        <p>Este próprio site! Feito com HTML5, CSS3 e JavaScript puro, sem frameworks.</p>
+        <div class="links-projeto">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">→ GitHub</a>
+        </div>
+      </div>
+
+      <!-- Projeto 6 -->
+      <div class="card-projeto">
+        <h3>Landing Page de Produto</h3>
+        <p>Página de vendas com seção hero, depoimentos e formulário de contato. 100% responsivo.</p>
+        <div class="links-projeto">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">→ GitHub</a>
+          <a href="https://example.com" target="_blank" rel="noopener noreferrer">→ Ver demo</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="separador" />
+
+  <!-- =============================================
+       SEÇÃO 4 — CONTATO
+       Formulário com validação em JavaScript (abaixo).
+       ============================================= -->
+  <section id="contato">
+    <h2>Contato</h2>
+
+    <div class="contato-layout">
+
+      <!-- Informações de contato direto -->
+      <div class="contato-info">
+        <p>Fique à vontade para entrar em contato por qualquer um dos canais abaixo, ou use o formulário ao lado.</p>
+        <br />
+        <div class="linha">✉️ arthur@email.com</div>
+        <div class="linha">💼 linkedin.com/in/arthurtiradentes</div>
+        <div class="linha">🐙 github.com/arthurtiradentes</div>
+      </div>
+
+      <!-- Formulário — novalidate desativa validação nativa do browser
+           para usarmos a nossa própria validação em JavaScript -->
+      <form id="form-contato" novalidate>
+
+        <!-- Campo Nome -->
+        <div class="grupo">
+          <label for="nome">Nome</label>
+          <input
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Seu nome completo"
+          />
+          <!-- Área onde o JS exibe a mensagem de erro do campo -->
+          <span class="msg-erro" id="erro-nome"></span>
+        </div>
+
+        <!-- Campo E-mail -->
+        <div class="grupo">
+          <label for="email">E-mail</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="seu@email.com"
+          />
+          <span class="msg-erro" id="erro-email"></span>
+        </div>
+
+        <!-- Campo Mensagem -->
+        <div class="grupo">
+          <label for="mensagem">Mensagem</label>
+          <textarea
+            id="mensagem"
+            name="mensagem"
+            placeholder="Escreva sua mensagem aqui..."
+          ></textarea>
+          <span class="msg-erro" id="erro-mensagem"></span>
+        </div>
+
+        <button type="submit" class="btn-enviar" id="btn-enviar">Enviar mensagem</button>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- =============================================
+       RODAPÉ
+       ============================================= -->
+  <footer>
+    <p>Feito por Arthur Tiradentes</p>
+  </footer>
+
+  <!-- =============================================
+       MODAL DE CONFIRMAÇÃO
+       Aparece após o formulário ser enviado com sucesso.
+       A classe "aberto" é adicionada/removida pelo JavaScript.
+       ============================================= -->
+  <div class="modal-fundo" id="modal">
+    <div class="modal-caixa">
+      <h3>✅ Mensagem enviada com sucesso!</h3>
+      <p>Obrigado pelo contato  . Responderei em breve pelo e-mail informado.</p>
+      <button id="btn-fechar-modal">Fechar</button>
+    </div>
+  </div>
+
+  <!-- =============================================
+       JAVASCRIPT
+       Responsabilidades:
+         1. Alternar tema claro / escuro
+         2. Marcar link ativo no menu ao rolar
+         3. Validar e simular envio do formulário
+         4. Abrir e fechar o modal de confirmação
+       ============================================= -->
+  <script>
+    /* -----------------------------------------------
+       1. TEMA CLARO / ESCURO
+       Salva a escolha no localStorage para manter
+       entre visitas.
+    ----------------------------------------------- */
+    const btnTema = document.getElementById('btn-tema');
+    const html    = document.documentElement; // elemento <html>
+
+    // Ao carregar, aplica o tema salvo (ou claro por padrão)
+    const temaSalvo = localStorage.getItem('tema') || 'light';
+    aplicarTema(temaSalvo);
+
+    // Alterna o tema ao clicar no botão
+    btnTema.addEventListener('click', function () {
+      const temaAtual = html.getAttribute('data-theme');
+      const novoTema  = temaAtual === 'light' ? 'dark' : 'light';
+      aplicarTema(novoTema);
+    });
+
+    /**
+     * Aplica o tema e atualiza o ícone do botão.
+     * @param {string} tema - 'light' ou 'dark'
+     */
+    function aplicarTema(tema) {
+      html.setAttribute('data-theme', tema);
+      btnTema.textContent = tema === 'light' ? '🌙' : '☀️';
+      localStorage.setItem('tema', tema);
+    }
+
+
+    /* -----------------------------------------------
+       2. LINK ATIVO NO MENU
+       Usa IntersectionObserver para detectar qual seção
+       está visível e destacar o link correspondente.
+    ----------------------------------------------- */
+    const links   = document.querySelectorAll('.nav-links a');
+    const secoes  = document.querySelectorAll('section[id]');
+
+    const observer = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (entrada) {
+        if (entrada.isIntersecting) {
+          const id = entrada.target.id;
+          // Remove "ativo" de todos e adiciona só no link atual
+          links.forEach(function (link) {
+            link.classList.remove('ativo');
+            if (link.getAttribute('href') === '#' + id) {
+              link.classList.add('ativo');
+            }
+          });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+
+    // Observa cada seção
+    secoes.forEach(function (secao) {
+      observer.observe(secao);
+    });
+
+
+    /* -----------------------------------------------
+       3. VALIDAÇÃO DO FORMULÁRIO
+       Verifica campos antes de "enviar". Após validação:
+         - Simula envio com 1 segundo de espera
+         - Limpa o formulário
+         - Exibe o modal de confirmação
+    ----------------------------------------------- */
+    const form       = document.getElementById('form-contato');
+    const inputNome  = document.getElementById('nome');
+    const inputEmail = document.getElementById('email');
+    const inputMsg   = document.getElementById('mensagem');
+    const btnEnviar  = document.getElementById('btn-enviar');
+
+    // Regex simples para validar formato de e-mail
+    const regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    /**
+     * Mostra ou limpa o erro de um campo.
+     * Retorna true se válido, false se inválido.
+     *
+     * @param {HTMLElement} campo   - Input ou textarea
+     * @param {string}      erroId  - ID do span de erro
+     * @param {string}      msg     - Mensagem de erro (vazia = sem erro)
+     */
+    function definirErro(campo, erroId, msg) {
+      var spanErro = document.getElementById(erroId);
+      if (msg) {
+        campo.classList.add('erro');
+        spanErro.textContent = msg;
+        return false;
+      }
+      campo.classList.remove('erro');
+      spanErro.textContent = '';
+      return true;
+    }
+
+    /**
+     * Valida todos os campos e retorna true se tudo ok.
+     */
+    function validarFormulario() {
+      var valido = true;
+
+      // Valida nome
+      var nome = inputNome.value.trim();
+      if (nome === '') {
+        valido = definirErro(inputNome, 'erro-nome', 'Informe seu nome.') && valido;
+      } else {
+        definirErro(inputNome, 'erro-nome', '');
+      }
+
+      // Valida e-mail
+      var email = inputEmail.value.trim();
+      if (email === '') {
+        valido = definirErro(inputEmail, 'erro-email', 'Informe seu e-mail.') && valido;
+      } else if (!regexEmail.test(email)) {
+        valido = definirErro(inputEmail, 'erro-email', 'E-mail inválido. Use o formato: nome@dominio.com') && valido;
+      } else {
+        definirErro(inputEmail, 'erro-email', '');
+      }
+
+      // Valida mensagem
+      var msg = inputMsg.value.trim();
+      if (msg === '') {
+        valido = definirErro(inputMsg, 'erro-mensagem', 'Escreva uma mensagem.') && valido;
+      } else {
+        definirErro(inputMsg, 'erro-mensagem', '');
+      }
+
+      return valido;
+    }
+
+    // Limpa erro do campo assim que o usuário começa a digitar
+    [inputNome, inputEmail, inputMsg].forEach(function (campo) {
+      campo.addEventListener('input', function () {
+        campo.classList.remove('erro');
+        var erroId = 'erro-' + campo.id;
+        var spanErro = document.getElementById(erroId);
+        if (spanErro) spanErro.textContent = '';
+      });
+    });
+
+    // Intercepta o submit do formulário
+    form.addEventListener('submit', function (evento) {
+      evento.preventDefault(); // impede recarregar a página
+
+      if (!validarFormulario()) return; // para se houver erro
+
+      // Desabilita botão durante o "envio"
+      btnEnviar.disabled = true;
+      btnEnviar.textContent = 'Enviando...';
+
+      // Simula envio com um pequeno atraso
+      setTimeout(function () {
+        // Limpa todos os campos
+        form.reset();
+
+        // Restaura o botão
+        btnEnviar.disabled = false;
+        btnEnviar.textContent = 'Enviar mensagem';
+
+        // Exibe o modal de confirmação
+        abrirModal();
+      }, 1000);
+    });
+
+
+    /* -----------------------------------------------
+       4. MODAL DE CONFIRMAÇÃO
+    ----------------------------------------------- */
+    var modal         = document.getElementById('modal');
+    var btnFecharModal = document.getElementById('btn-fechar-modal');
+
+    /** Exibe o modal */
+    function abrirModal() {
+      modal.classList.add('aberto');
+      document.body.style.overflow = 'hidden'; // trava scroll da página
+    }
+
+    /** Fecha o modal */
+    function fecharModal() {
+      modal.classList.remove('aberto');
+      document.body.style.overflow = ''; // restaura scroll
+    }
+
+    // Fechar ao clicar no botão
+    btnFecharModal.addEventListener('click', fecharModal);
+
+    // Fechar ao clicar fora da caixa do modal
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) fecharModal();
+    });
+
+    // Fechar com a tecla Escape
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') fecharModal();
+    });
+  </script>
+
+</body>
+</html>

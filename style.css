@@ -1,0 +1,465 @@
+/* =============================================
+   VARIÁVEIS DE TEMA — claro e escuro
+   Controladas pelo atributo data-theme no <html>
+   ============================================= */
+
+/* Tema claro (padrão) */
+:root {
+  --bg: #f9f9f9;
+  --bg-card: #ffffff;
+  --texto: #222222;
+  --texto-suave: #555555;
+  --borda: #dddddd;
+  --destaque: #4a6fa5;
+  --destaque-claro: #d0dff0;
+  --erro: #c0392b;
+}
+
+/* Tema escuro — aplicado quando <html data-theme="dark"> */
+[data-theme="dark"] {
+  --bg: #1a1a1a;
+  --bg-card: #242424;
+  --texto: #eeeeee;
+  --texto-suave: #aaaaaa;
+  --borda: #333333;
+  --destaque: #6a9fd8;
+  --destaque-claro: #1e3050;
+  --erro: #e07070;
+}
+
+/* =============================================
+   RESET BÁSICO
+   ============================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  /* Rolagem suave ao clicar nos links de âncora */
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: var(--bg);
+  color: var(--texto);
+  /* Transição suave ao trocar de tema */
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* =============================================
+   NAVEGAÇÃO FIXA NO TOPO
+   Visível em todas as seções sem recarregar a página.
+   ============================================= */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--borda);
+  z-index: 100;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.nav-conteudo {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Nome/logo no canto esquerdo */
+.nav-logo {
+  font-weight: bold;
+  font-size: 1rem;
+  color: var(--destaque);
+  text-decoration: none;
+}
+
+/* Lista de links de navegação */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Destaque ao passar o mouse e no link da seção ativa */
+.nav-links a:hover,
+.nav-links a.ativo {
+  background-color: var(--destaque-claro);
+  color: var(--destaque);
+}
+
+/* Botão de alternar tema */
+#btn-tema {
+  background: none;
+  border: 1px solid var(--borda);
+  border-radius: 4px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  font-size: 1rem;
+  color: var(--texto-suave);
+  transition: border-color 0.2s;
+}
+
+#btn-tema:hover {
+  border-color: var(--destaque);
+  color: var(--destaque);
+}
+
+/* =============================================
+   LAYOUT GERAL DAS SEÇÕES
+   ============================================= */
+section {
+  max-width: 900px;
+  margin: 0 auto;
+  /* padding-top grande para compensar a nav fixa */
+  padding: 90px 1.5rem 60px;
+}
+
+/* Linha separadora entre seções */
+.separador {
+  max-width: 900px;
+  margin: 0 auto;
+  border: none;
+  border-top: 1px solid var(--borda);
+}
+
+/* Título de cada seção */
+section h2 {
+  font-size: 1.4rem;
+  color: var(--destaque);
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--destaque-claro);
+}
+
+/* =============================================
+   SEÇÃO: SOBRE MIM
+   ============================================= */
+#sobre p {
+  color: var(--texto-suave);
+  margin-bottom: 0.75rem;
+}
+
+#sobre ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  color: var(--texto-suave);
+}
+
+#sobre ul li {
+  margin-bottom: 0.3rem;
+}
+
+/* =============================================
+   SEÇÃO: FORMAÇÃO
+   ============================================= */
+
+/* Cada item de formação é um card simples */
+.card-formacao {
+  background-color: var(--bg-card);
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.card-formacao h3 {
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.card-formacao .periodo {
+  font-size: 0.8rem;
+  color: var(--destaque);
+  margin-bottom: 0.3rem;
+}
+
+.card-formacao p {
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+/* Subtítulo de subseções (ex: Idiomas, Cursos) */
+.subtitulo {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 1.5rem 0 0.75rem;
+  color: var(--texto);
+}
+
+/* Lista de idiomas */
+.lista-idiomas {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.lista-idiomas li {
+  background-color: var(--destaque-claro);
+  color: var(--destaque);
+  border-radius: 4px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.85rem;
+}
+
+/* =============================================
+   SEÇÃO: PORTFÓLIO
+   ============================================= */
+
+/* Grade de cards de projetos */
+.grade-projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.card-projeto {
+  background-color: var(--bg-card);
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  padding: 1.25rem;
+  transition: border-color 0.2s, background-color 0.3s;
+}
+
+.card-projeto:hover {
+  border-color: var(--destaque);
+}
+
+.card-projeto h3 {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.card-projeto p {
+  font-size: 0.875rem;
+  color: var(--texto-suave);
+  margin-bottom: 0.75rem;
+}
+
+/* Links do projeto (GitHub, Demo) */
+.links-projeto {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.links-projeto a {
+  font-size: 0.82rem;
+  color: var(--destaque);
+  text-decoration: none;
+}
+
+.links-projeto a:hover {
+  text-decoration: underline;
+}
+
+/* =============================================
+   SEÇÃO: CONTATO — FORMULÁRIO
+   ============================================= */
+.contato-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.contato-info p {
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+  margin-bottom: 0.5rem;
+}
+
+/* Cada linha de contato direto */
+.contato-info .linha {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--texto-suave);
+  margin-bottom: 0.4rem;
+}
+
+/* Grupo de campo + label + erro */
+.grupo {
+  margin-bottom: 1rem;
+}
+
+.grupo label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+  color: var(--texto);
+}
+
+/* Inputs e textarea do formulário */
+.grupo input,
+.grupo textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--borda);
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--texto);
+  outline: none;
+  transition: border-color 0.2s, background-color 0.3s;
+}
+
+.grupo input:focus,
+.grupo textarea:focus {
+  border-color: var(--destaque);
+}
+
+/* Campo com erro de validação */
+.grupo input.erro,
+.grupo textarea.erro {
+  border-color: var(--erro);
+}
+
+/* Texto de erro abaixo do campo */
+.msg-erro {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--erro);
+  margin-top: 0.25rem;
+  min-height: 1rem;
+}
+
+.grupo textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Botão de envio */
+.btn-enviar {
+  width: 100%;
+  padding: 0.7rem;
+  background-color: var(--destaque);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-enviar:hover {
+  opacity: 0.85;
+}
+
+.btn-enviar:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =============================================
+   MODAL DE CONFIRMAÇÃO
+   Exibido após envio válido do formulário.
+   ============================================= */
+.modal-fundo {
+  /* Ocupa a tela toda e fica sobre tudo */
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Começa invisível; JS adiciona .aberto para mostrar */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.modal-fundo.aberto {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.modal-caixa {
+  background-color: var(--bg-card);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 2rem;
+  max-width: 380px;
+  width: 90%;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+
+.modal-caixa p {
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+  margin: 0.5rem 0 1.5rem;
+}
+
+/* Botão fechar dentro do modal */
+.modal-caixa button {
+  padding: 0.6rem 1.5rem;
+  background-color: var(--destaque);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.modal-caixa button:hover {
+  opacity: 0.85;
+}
+
+/* =============================================
+   RODAPÉ
+   ============================================= */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+  border-top: 1px solid var(--borda);
+  margin-top: 2rem;
+  transition: border-color 0.3s;
+}
+
+/* =============================================
+   RESPONSIVIDADE — telas pequenas
+   ============================================= */
+@media (max-width: 640px) {
+  .contato-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .grade-projetos {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links a {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.5rem;
+  }
+}
